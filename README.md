@@ -18,7 +18,7 @@ git clone https://github.com/transpect/docx2tex --recursive
 * works on Windows, Linux and Mac OS X
 
 ## run docx2tex
-You can run docx2tex with a Bash script (Linux, Mac OSX, Cygwin) or the Windows batch script whose options are somewhat limited, compared to the Bash script.
+You can run docx2tex with a Bash script (Linux, Mac OSX, Cygwin) or the Windows batch script whose options are somewhat limited, compared to the Bash script. For quick tests without a local Java/Calabash setup, you can also [run docx2tex online with a .docx file](https://socialistic.ai/en/skill/docx2tex-7a98a4?utm_source=github&utm_medium=readme&utm_campaign=20261209-libreoffice-file-problems-social&utm_content=hyperlink).
 
 ### Linux/MacOSX
 ```
